@@ -26,7 +26,8 @@ jobs:
       - name: Copy static files
         run: |
           mkdir -p _site
-          cp index.html robots.txt sitemap.* _site/ 2>/dev/null || true
+          cp index.html robots.txt sitemap.* CNAME .nojekyll _site/ 2>/dev/null || true
+          cp *.jpg *.png _site/ 2>/dev/null || true
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
