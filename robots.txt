@@ -1,8 +1,4 @@
-# robots.txt for https://www.thrivewithkaushik.com
-
 User-agent: *
-Disallow:
+Allow: /
 
-# Allow all search engines to crawl everything
-
-Sitemap: https://www.thrivewithkaushik.com/sitemap.xml
+Sitemap: https://thrivewithkaushik.com/sitemap.xml
